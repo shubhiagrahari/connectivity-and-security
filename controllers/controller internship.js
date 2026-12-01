@@ -7,7 +7,7 @@ const getAllInternships = async (req, res) => {
   try {
 
     const page = Number(req.query.page) || 1;
-    const limit = Number(req.query.limit) || 5;
+    const limit = Number(req.query.limit) || 100;
 
     const offset = (page - 1) * limit;
 
@@ -77,6 +77,7 @@ const createInternship = async (req, res) => {
     const {
       title,
       company,
+      domain,
       location,
       stipend,
       duration
@@ -84,10 +85,10 @@ const createInternship = async (req, res) => {
 
     const result = await pool.query(
       `INSERT INTO internships
-      (title, company, location, stipend, duration)
-      VALUES ($1,$2,$3,$4,$5)
+      (title, company, domain, location, stipend, duration)
+      VALUES ($1,$2,$3,$4,$5,$6,$7)
       RETURNING *`,
-      [title, company, location, stipend, duration]
+      [title, company,domain, location, stipend, duration]
     );
 
     res.status(201).json({
@@ -122,6 +123,7 @@ const updateInternship = async (req, res) => {
     const {
       title,
       company,
+      domain,
       location,
       stipend,
       duration
@@ -131,14 +133,16 @@ const updateInternship = async (req, res) => {
       `UPDATE internships
        SET title=$1,
            company=$2,
-           location=$3,
-           stipend=$4,
-           duration=$5
-       WHERE id=$6
+           domain=$3,
+           location=$4,
+           stipend=$5,
+           duration=$6
+       WHERE id=$7
        RETURNING *`,
       [
         title,
         company,
+        domain,
         location,
         stipend,
         duration,

@@ -1,26 +1,32 @@
-Internship REST API
+<!--  -->
 
-Tech Stack
+Internship Board Portal
 
-
+Features
+Internship data fetched from PostgreSQL database
+REST API using Express.js
+Search internships by title and company
+Filter internships by domain
+Apply form with validation
+Loading and retry states
+Pagination support
+Helmet security headers
+Express rate limiting
+Server-side validation
+PostgreSQL integration
+Technologies
+HTML
+CSS
+JavaScript
 Node.js
 Express.js
 PostgreSQL
-
-Setup
-
-
+Run Project
 npm install
-npm run dev
 
-API Endpoints
+npm start
 
-
+API Endpoint
 GET /api/internships
-GET /api/internships/:id
-POST /api/internships
-PUT /api/internships/:id
-DELETE /api/internships/:id
 
-Pagination
-GET /api/internships?page=1&limit=5
+POST /api/internships

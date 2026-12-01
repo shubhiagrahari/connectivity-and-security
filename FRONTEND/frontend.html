@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>search Job</title>
+  <link rel="stylesheet" href="frontend.css">
+</head>
+<body>
+<header>
+<h1 style="font-style: normal ; font-weight: bold; font-size: 40px;">Intership Board</h1>
+  <h2>find interships by role and domain</h2>
+</header>
+<div><h2>Search Internship</h2>
+  <input  id="search" type="text" placeholder="Search by title or company...">
+
+
+</div>
+
+<div><h2>Domain</h2>
+  <select id="select">
+    <option value="">All Domain</option>
+    <option value="web development">Web Development</option>
+    <option value="data science">Data Science</option>
+    <option value="mobile app development">Mobile App Development</option>
+    <option value="ui/ux design">UI/UX Design</option>
+    <option value="digital marketing">Digital Marketing</option>
+     <option value="cloud computing">cloud computing </option>
+      <option value="java developer">java Developer</option>
+       <option value="cyber security">cyber security</option>
+         <option value="software development">Software Development</option>
+       </select>
+
+
+</div>
+
+
+<article>
+<div id="loading">Loading...</div>
+
+<div id="applicationForm" style="display:none;">
+
+    <h2>Apply For Internship</h2>
+
+    <input
+        type="text"
+        id="name"
+        placeholder="Enter Name"
+    >
+
+    <input
+        type="email"
+        id="email"
+        placeholder="Enter Email"
+    >
+
+    <button id="submitApplication">
+        Submit Application
+    </button>
+
+</div>
+  
+  <ul id="list" >
+    <li>
+      
+     
+
+    </li>
+   
+    
+      
+  </ul>
+
+  
+</article>
+
+  <script src="frontend.js"></script>
+</body>
+</html>

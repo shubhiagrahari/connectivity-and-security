@@ -1,0 +1,156 @@
+header{
+  text-align: center;
+}
+*{
+  margin: 0;
+  padding: 15px;
+  box-sizing: border-box;
+  background-color: #eaf2fb;
+ 
+}
+input[type="text"]{
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #767272;
+  border-radius: 4px;
+  input:active{
+    border: 1px solid #3287e1;
+  }
+}
+select{
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #767272;
+  border-radius: 4px;
+   select:active{
+    border: 1px solid #225b98;
+  }
+}
+option{
+  text-transform: capitalize;
+}
+option:hover{
+  background-color: #6a6d70;
+  padding: 10px;
+  
+ 
+}
+
+h3{
+  
+  font-size: 19px;
+ text-align: center;
+ padding-top: 10px;
+  height: 40px;
+  width: 250px;
+  border: 1px solid #cec9c9;
+  border-radius: 20px;
+  /* background-color: #a3c7ef; */
+  color: #1919d896;
+  font-weight: bold;
+   
+
+}
+span{
+  font-size: 21px;
+  font-weight: bold;
+  background-color: white;
+
+}
+p{
+  font-size: 18px;
+  display: inline-block;
+   background-color: transparent;
+
+ 
+  
+}
+li{
+  list-style: none;
+  border: 3px solid #767272;
+  border-radius: 20px;
+  padding: 10px;
+  margin-bottom: 10px;
+  background-color: #f4f9ff;
+  height: 380px;
+  width: 400px;
+}
+li:active{
+   border-color: #2409f0;
+   border: 4px;
+  box-shadow: 5px 7px 8px rgba(55, 146, 211, 0.1);
+}
+h1{
+   background-color: transparent;
+}
+ul{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  padding: 20px;
+}
+button{
+  background-color: #2048fa;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  width: 100%;
+  margin-top: 10px;
+}
+@media (max-width:798px) {
+  ul {
+    flex-direction: column;
+    align-items: center;
+  }
+  li {
+    width: 100%;
+   
+   
+  }
+}
+
+.card{
+
+    /* width:300px;
+    padding:20px; */
+    height:400px;
+
+    border:2px solid #ccc;
+
+    border-radius:20px;
+
+    background:white;
+
+    list-style:none;
+
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+
+ .domain{
+
+    background:#dce6ff;
+
+    color:#3f51b5;
+
+    padding:8px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    margin-bottom:15px;
+    margin-left: 40px;
+} 
+
+#application-form{
+  /* width: 100%;
+  max-width: 400px;
+  margin: 0 auto;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background-color: #f9f9f9; */
+  display:none;
+}
